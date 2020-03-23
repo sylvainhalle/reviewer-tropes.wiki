@@ -1,4 +1,4 @@
-Use un-scientific arguments and vocabulary to judge the value of a scientific contribution.
+Use un-scientific arguments and vocabulary to judge the value of a scientific contribution. This trope does not occur because of the mere occurrence of a vague expression, but by its absence of definition or further explanation.
 
 ## Examples
 
