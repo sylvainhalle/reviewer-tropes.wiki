@@ -7,4 +7,4 @@ Evaluate a paper solving problem P as if it were a paper solving some other prob
 ## See also
 
 - [Scope creep](Scope-creep)
-- [Unrelated problem](Unrelated-problem)
+- [Straw man](Straw-man)
