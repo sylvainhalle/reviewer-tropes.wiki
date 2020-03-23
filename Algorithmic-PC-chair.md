@@ -1,1 +1,1 @@
-Any PC chair whose decisions could be replaced by a script. A typical such script is to average all scores for a paper and accept those over a tunable threshold T.
+Any Program Committee chair whose decisions could be replaced by a script. A typical such script is to average all scores for a paper and accept those over a tunable threshold T.
