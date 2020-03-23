@@ -1,0 +1,1 @@
+When a paper is the first to address a new problem P, complain that it does not compare itself to other works on P.
