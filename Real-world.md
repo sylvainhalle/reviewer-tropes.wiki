@@ -10,3 +10,4 @@ If the paper does contain "real world" data, complain there is [not enough](Not-
 ## See also
 
 * [Practical relevance](Practical-relevance)
+* [Uncommon sense](Uncommon-sense)
