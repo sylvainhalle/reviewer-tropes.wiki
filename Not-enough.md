@@ -1,4 +1,4 @@
-When a paper contains some amount of some thing _X_ that can be counted, complain there is not enough of _X_ but do **not** specify how much of _X_ would be enough.
+When a paper contains some amount of some thing _X_ that can be counted, complain there is not enough of _X_ but do*not specify **how much** of _X_ would be enough, or **why** _X_ is not enough.
 
 ## Examples
 
