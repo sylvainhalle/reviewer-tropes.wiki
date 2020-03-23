@@ -1,1 +1,1 @@
-Ignore any rebuttals to your objections. Anyway, the reviewing system gives you the last word.
+Ignore any rebuttals to your objections. Anyway, the reviewing system gives you the last word, and there is no consequence in maintaining an opinion based on invalid arguments.
