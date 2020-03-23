@@ -9,7 +9,7 @@ The tropes are purposefully written in a sardonic style, in the form of short _a
 - "Spike, your criticism of the experimental section looks like [trend denial](Trend-denial); could you be more specific about the issues you raise?"
 - "Glenda, I'd like you to justify why you think the datasets used are not [representative of the real world](Real-world). Does the [absence of a user study](No-people-involved) really undermine the paper's contribution?"
 - "Alfred, your negative criticism of the paper is a rewording of the author's threats to validity. Don't you think this is a case of [regrettable honesty](Regrettable-honesty)?"
-- "We understand Reviewer 2's concern about the [large number of examples](Too-much), but were asked in a previous round of revisions to add more; this places us in a [P or not P](P-or-not-P) situation."
+- "We understand Reviewer 2's concern about the [large number of examples](Too-much), but were asked in a previous round of revisions to add more; this places us in a [P and not P](P-and-not-P) situation."
 
 ## Related readings
 
