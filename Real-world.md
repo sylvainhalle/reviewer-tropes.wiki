@@ -9,5 +9,6 @@ If the paper does contain "real world" data, complain there is [not enough](Not-
 
 ## See also
 
+* [Facebook suffices](Facebook-suffices)
 * [Practical relevance](Practical-relevance)
 * [Uncommon sense](Uncommon-sense)
