@@ -1,10 +1,15 @@
-Scientific knowledge progresses mainly through the publication of scientific papers, themselves submitted to the unforgiving process of **peer review**. Computer Science is no exception, with the majority of its publications going through reviewers in journals and conferences.
+Scientific knowledge progresses mainly through the publication of scientific papers, themselves submitted to the unforgiving process of **peer review**.
+
+Computer Science is no exception, with the majority of its publications going through reviewers in journals and conferences. However, it appears we computer scientists are especially good at being **nasty** reviewers, as Bertrand Meyer [pointed out](https://cacm.acm.org/blogs/blog-cacm/123611-the-nastiness-problem-in-computer-science/fulltext) almost ten years ago. As authors, we all have been witnesses or victims of reviews containing objections and criticisms that are abusive, thinly justified, or even just plain wrong. Since our reviewing system often gives the [last word](Last-word) to the reviewers, we are often forced to take these objections silently and soldier on.
 
 
+
+## Related readings
 
 This wiki has a few spiritual parents and siblings:
 
 * [How NOT to review a paper](https://dl.acm.org/doi/10.1145/1519103.1519122), a Computer Science paper by Graham Cormode that "details techniques that are unethical, unfair, or just plain nasty". (Free copy [here](https://sigmodrecord.org/publications/sigmodRecord/0812/p100.open.cormode.pdf))
+* [The Nastiness Problem in Computer Science](https://cacm.acm.org/blogs/blog-cacm/123611-the-nastiness-problem-in-computer-science/fulltext), Meyer's paper reference above
 * [The Devil's Dictionary](http://thedevilsdictionary.com) by Ambrose Bierce, first published in 1906 and consisting of "common words followed by humorous and satirical definitions". See on [Wikipedia](https://en.wikipedia.org/wiki/The_Devil's_Dictionary).
 * Schopenauer's [The Art of Being Right: 38 Ways to Win an Argument](https://en.wikipedia.org/wiki/The_Art_of_Being_Right), an inventory of sophisms and oratory tactics one can use in a discussion to get the final word.
 * [TV Tropes](https://tvtropes.org), for the organization of the site into a wiki of "tropes".
