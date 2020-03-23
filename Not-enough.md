@@ -5,3 +5,7 @@ When a paper contains some amount of some thing _X_ that can be counted, complai
 * "The paper's claims should be validated on many more use cases."
 * "The experiments evaluate the algorithm on problems that are too small."
 * "There are too few examples to understand the contribution."
+
+## See also
+
+* [Too much](Too-much)
