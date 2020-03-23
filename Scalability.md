@@ -1,1 +1,1 @@
-Whatever a paper says, argue it does not address "scalability", or that it is not "scalable". Whether the notion of scalability makes sense in the context is irrelevant.
+Whatever a paper says, argue it does not address "scalability", or that it is not "scalable". Whether the notion of scalability makes sense in the context is irrelevant. Used in particular to argue something would not scale for [real world](Real-world) problems.
