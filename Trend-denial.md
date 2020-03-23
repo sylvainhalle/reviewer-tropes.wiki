@@ -2,5 +2,5 @@ Given a graph of experimental data showing a _clear_ trend, claim the trend woul
 
 ## See also
 
+* [Doubt](Doubt)
 * [Killer outlier](Killer-outlier)
-* [Lying numbers](Lying-numbers)
