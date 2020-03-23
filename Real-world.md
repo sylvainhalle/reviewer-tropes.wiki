@@ -1,6 +1,8 @@
-If a paper performs experiments on synthetic (or otherwise generated) data, complain it does not use _real world_ data. Do not explain what this would change to the paper's claims, or what exactly counts as "real world" to you.
+If a paper performs experiments on synthetic (or otherwise generated) data, complain it does not use _real world_ data. Do not explain what this would change to the paper's claims, or what exactly counts as "real world" to you. Cormode mentions:
 
-If the paper does contain "real world" data, complain there is [not enough](Not-enough).
+> [...] synthetic data is dismissed as being unrepresentative of real distributions; a real data set is just a single instance, and unrepresentative of “real” real data.
+
+Hence, if the paper does contain "real world" data, complain there is [not enough](Not-enough).
 
 ## Examples
 
