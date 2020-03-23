@@ -2,6 +2,11 @@ If a paper performs experiments on synthetic (or otherwise generated) data, comp
 
 If the paper does contain "real world" data, complain there is [not enough](Not-enough).
 
+## Examples
+
+* You write a tool that requires a user to answer five questions asked by a GUI wizard instead of writing 200 lines of C++ code. You assert that this makes the task simpler; someone retorts that this claim "was not verified on real people".
+* You write a new floating-point multiplication routine, and show it is faster than another one using randomly generated numbers. Someone complains that you "did not test with numbers from real world problems".
+
 ## See also
 
 * [Practical relevance](Practical-relevance)
