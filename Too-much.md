@@ -1,4 +1,4 @@
-When a paper contains some amount of some thing _X_ that can be counted, complain there is too much of _X_.
+When a paper contains some amount of some thing _X_ that can be counted, complain there is too much of _X_ but do not explain why.
 
 ## Examples
 
