@@ -2,4 +2,4 @@ When a paper contains some amount of some thing _X_ that can be counted, complai
 
 ## See also
 
-* [Not enough](Not_Enough)
+* [Not enough](Not-enough)
