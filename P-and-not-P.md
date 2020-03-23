@@ -1,0 +1,3 @@
+A trope that involves the (un)coordinated action of at least two reviewers, with one asking P while the other asks the opposite of P. For example, one reviewer may say there are [not enough](Not-enough) technical details while another says there is [too much](Too-much).
+
+When a paper is overseen by an [algorithmic editor](Algorithmic-editor), both reviews may be sent without any further editorial instruction, leaving the authors wondering what to do.
