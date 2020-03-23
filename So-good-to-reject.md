@@ -3,6 +3,7 @@ Reject a paper on which you mostly have positive things to say. A form of [non s
 ## Examples
 
 * "The paper presents an interesting and important contribution and is well motivated. In its current state I cannot vote for acceptance."
+* "A well-rounded paper that will surely be of interest to the audience of conference XYZ." Decision: weak reject.
 
 ## See also
 
