@@ -1,0 +1,1 @@
+For a paper solving problem P, list a large number of references not mentioned in the paper, and that solve a *different* but related problem. Do not explain how their absence invalidates the contribution. Can degenerate into [inventory of the Universe](Inventory-of-the-Universe).
