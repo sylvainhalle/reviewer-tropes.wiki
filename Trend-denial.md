@@ -2,5 +2,5 @@ Given a graph of experimental data showing a _clear_ trend, claim the trend woul
 
 ## See also
 
-* [Killing outlier](Killing-outlier)
+* [Killer outlier](Killer-outlier)
 * [Lying numbers](Lying-numbers)
