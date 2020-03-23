@@ -21,6 +21,10 @@ This wiki has a few spiritual parents and siblings:
 * Schopenauer's [The Art of Being Right: 38 Ways to Win an Argument](https://en.wikipedia.org/wiki/The_Art_of_Being_Right), an inventory of sophisms and oratory tactics one can use in a discussion to get the final word.
 * [TV Tropes](https://tvtropes.org), for the organization of the site into a wiki of "tropes".
 
+## Important warning
+
+This wiki is **humorous** and **ironic** on purpose. I **do not encourage** reviewers to employ any of these "tactics" (nor do I consciously use them myself); the intent is rather to make people (authors, reviewers and chairs) aware of the various slippages, half-truths and unwarranted conclusions that can sometimes creep into paper reviews.
+
 ## A binary system
 
 Many of these tropes are found in pairs that are opposite of each other, and which can be used by a reviewer as a form of ["Catch-22"](https://en.wikipedia.org/wiki/Catch-22_(logic)). This is what Cormode, in his paper, calls "the Goldilocks method". That is, regardless of the publication to review, one of the two tropes can always be used depending on the context:
