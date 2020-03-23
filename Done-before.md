@@ -2,6 +2,5 @@ Claim that what a paper presents has been done before. Remain elusive as to **wh
 
 ## See also
 
-- [Not so related](Not-so-related)
 - [Not new](Not-new)
 - [So related](So-related)
