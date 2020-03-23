@@ -1,0 +1,1 @@
+Ask a paper to cite and position itself with respect to an abusively broad scope of works and topics, most of which being only vaguely relevant to the problem. Can be seen as a form of [not enough](Not-enough) or [scope creep](Scope-creep) applied to literature review.
