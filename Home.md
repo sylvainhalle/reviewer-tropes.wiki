@@ -2,7 +2,7 @@ Scientific knowledge progresses mainly through the publication of scientific pap
 
 Computer Science is no exception, with the majority of its publications going through reviewers in journals and conferences. However, it appears we computer scientists are especially good at being **nasty** reviewers, as Bertrand Meyer [pointed out](https://cacm.acm.org/blogs/blog-cacm/123611-the-nastiness-problem-in-computer-science/fulltext) almost ten years ago. As authors, we all have been witnesses or victims of reviews containing objections and criticisms that are abusive, thinly justified, or even just plain wrong. Since our reviewing system often gives the [last word](Last-word) to the reviewers, we are often forced to take these objections silently and soldier on.
 
-
+This wiki is an inventory of what are called **tropes**; a trope is defined as a "commonly recurring literary and rhetorical device, motif or cliché in creative works". Paper reviews arguably count as creative works in their own right; therefore, this wiki lists the commonly occurring sophisms, boilerplate criticisms and suspicious arguments an ill-intentioned referee could serve to a unsuspecting authors.
 
 ## Related readings
 
