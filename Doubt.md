@@ -5,4 +5,7 @@ Oppose something without any argument. A case of [non sequitur](Non-sequitur) wi
 * "I doubt the implementation is correct." (Don't say why.)
 * "I doubt the experimental results obtained are representative of the [real world](Real-world)."
 * "I doubt Corollary X follows from Theorem Y."
-* "The 4 pages of plots and empirical data are not convincing."
+
+## See also
+
+* [Not convinced](Not-convinced)
