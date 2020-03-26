@@ -1,4 +1,6 @@
-Question an assertion without argument, by saying it "remains to be shown". [Practical relevance](Practical-relevance) or [uncommon sense](Uncommon-sense) with different clothes.
+Question an assertion without any argument, by saying it "remains to be shown". A case of [practical relevance](Practical-relevance) or [uncommon sense](Uncommon-sense) with different clothes.
+
+If the assertion you question has little impact on the paper's contribution, this becomes a case of [baby out with the bathwater](Baby-out-with-the-bathwater).
 
 ## Examples
 
