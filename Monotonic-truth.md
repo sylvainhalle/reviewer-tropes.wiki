@@ -3,3 +3,7 @@ Dismiss any argument that contradicts a previously held viewpoint, regardless of
 ## Examples
 
 * "The paper proposes a multi-threaded algorithm for solving problem X. Yet Ramarkishnan (1949) asserted that this was not feasible."
+
+## See also
+
+* [Simon says](Simon says)
