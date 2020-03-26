@@ -3,6 +3,7 @@ Reject any claim or assumption which, under most circumstances, would be regarde
 ## Examples
 
 * "The proof of theorem X should be confirmed experimentally."
+* "The authors claim that their approach, which requires writing 5 lines of code instead of 500, is simpler. This unjustified claim should be confirmed by an appropriate user study."
 
 ## See also
 
