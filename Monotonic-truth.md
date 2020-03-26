@@ -6,4 +6,4 @@ Dismiss any argument that contradicts a previously held viewpoint, regardless of
 
 ## See also
 
-* [Simon says](Simon says)
+* [Simon says](Simon-says)
