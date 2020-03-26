@@ -9,3 +9,4 @@ Spit out whatever argument some big head in the field ("Simon") asserts without 
 ## See also
 
 * [Monotonic truth](Monotonic-truth)
+* [No one says](No-one-says)
