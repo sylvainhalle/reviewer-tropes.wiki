@@ -7,5 +7,5 @@ Complain about the absence of definitions for mathematical notation which is com
 
 ## See also
 
-* [Inventory of the Universe](Inventory of the Universe)
-* [Uncommon sense](Uncommon sense)
+* [Inventory of the Universe](Inventory-of-the-Universe)
+* [Uncommon sense](Uncommon-sense)
