@@ -1,0 +1,3 @@
+Assign a paper to a methodological category based on one of the methods it uses, and then criticize it for failing to satisfy requirements associated with that category, regardless of whether these requirements are relevant to the paper's claims.
+
+> A paper containing a table is an empirical study; a paper containing a definition is a theory paper. Papers containing both should be rejected for lack of focus.
